@@ -1,0 +1,47 @@
+<resources>
+    <string name="app_name">Axion Translator</string>
+    <string name="brand_wordmark">AXION</string>
+    <string name="brand_subtitle">Voice &amp; Screen Translator</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_voice">Voice Notes</string>
+    <string name="nav_screen">Translate</string>
+    <string name="nav_notes">Notes</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Voice-to-Notes -->
+    <string name="voice_start">Start Recording</string>
+    <string name="voice_pause">Pause</string>
+    <string name="voice_resume">Resume</string>
+    <string name="voice_stop_save">Stop &amp; Save</string>
+    <string name="voice_listening">Listening…</string>
+    <string name="voice_paused">Paused</string>
+    <string name="voice_ready">Ready to record</string>
+    <string name="voice_reconnecting">Recovering session…</string>
+
+    <!-- Screen Translation -->
+    <string name="screen_toggle_title">Screen Translation Overlay</string>
+    <string name="screen_start_button">Start Screen Translation</string>
+    <string name="screen_stop_button">Stop Overlay Service</string>
+    <string name="screen_bubble_active">Floating bubble active</string>
+    <string name="screen_bubble_inactive">Floating bubble off</string>
+
+    <!-- Notifications -->
+    <string name="notif_channel_voice_name">Voice Recording</string>
+    <string name="notif_channel_voice_desc">Active foreground notification during Voice-to-Notes transcription</string>
+    <string name="notif_channel_screen_name">Screen Translation</string>
+    <string name="notif_channel_screen_desc">Active foreground notification during Screen Translation overlay</string>
+    <string name="notif_action_pause">Pause</string>
+    <string name="notif_action_resume">Resume</string>
+    <string name="notif_action_stop">Stop</string>
+    <string name="notif_action_translate">Translate Screen</string>
+
+    <!-- Privacy & Errors -->
+    <string name="error_mic_permission_denied">Microphone permission is required to record voice notes.</string>
+    <string name="error_overlay_permission_denied">Display over other apps permission is required for the floating bubble.</string>
+    <string name="error_screen_capture_denied">Screen capture permission was cancelled or denied.</string>
+    <string name="error_no_internet">No internet connection. Download offline language models in Settings for offline use.</string>
+    <string name="error_speech_unavailable">Speech recognition service is unavailable on this device.</string>
+    <string name="error_protected_screen">No readable text found. Protected or secure apps cannot be captured.</string>
+</resources>

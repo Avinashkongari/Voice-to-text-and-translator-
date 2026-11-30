@@ -1,0 +1,6 @@
+{
+  "name": "Axion Translator",
+  "description": "Offline-capable Voice-to-Notes speech transcription and Screen Translation Overlay with ML Kit OCR and on-device translation for Hindi, English, and Hinglish.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
