@@ -57,8 +57,8 @@ All notes and translation history stay stored locally in Room SQLite and are nev
 
 ### Prerequisites
 - Android Studio Ladybug / Meerkat or newer
-- JDK 17
-- Android SDK 36 (Min SDK 26)
+- JDK 21 (Temurin / OpenJDK 21)
+- Android SDK 36 / 36.1 (Min SDK 26)
 
 ### Local Commands
 ```bash
